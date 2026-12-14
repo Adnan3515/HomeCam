@@ -8,3 +8,6 @@ local.properties
 *.aab
 *.jks
 *.keystore
+
+# The published app (also on the Releases page)
+!apk/HomeCam.apk

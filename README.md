@@ -5,7 +5,7 @@ At home it talks straight to the recorder over Wi-Fi, which is fast, full qualit
 
 HomeCam replaces using two apps (Hik-Connect on Wi-Fi and EZVIZ on mobile data). It adds an NVR-style playback screen, almost every recorder setting, and **workers**: people who may only watch live video of chosen cameras, only on the home network.
 
-> **Download:** get `HomeCam.apk` from the [**Releases**](../../releases/latest) page and install it on an Android phone (Android 7.0 or newer).
+> **Download:** [`apk/HomeCam.apk`](apk/HomeCam.apk) (or from the [**Releases**](../../releases/latest) page) and install it on an Android phone (Android 7.0 or newer).
 > The first time it opens, the app asks for an **install code**. Ask the owner for it.
 
 ---
