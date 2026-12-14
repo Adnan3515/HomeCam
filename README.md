@@ -10,7 +10,32 @@ HomeCam replaces using two apps (Hik-Connect on Wi-Fi and EZVIZ on mobile data).
 
 ---
 
+## Screenshots
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/home.svg" width="220"><br><b>Home</b> – all cameras, Wi-Fi or cloud</td>
+<td align="center"><img src="docs/screenshots/live.svg" width="220"><br><b>Live view</b> – sound, talk, record, PTZ</td>
+<td align="center"><img src="docs/screenshots/playback.svg" width="220"><br><b>Playback</b> – several cameras in sync</td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/calendar.svg" width="220"><br><b>Calendar &amp; events</b></td>
+<td align="center"><img src="docs/screenshots/settings.svg" width="220"><br><b>Recorder settings</b></td>
+<td align="center"><img src="docs/screenshots/delete.svg" width="220"><br><b>Delete recordings</b></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/workers.svg" width="220"><br><b>Workers</b> – live-only users</td>
+<td align="center"><img src="docs/screenshots/worker-code.svg" width="220"><br><b>Worker QR / typed code</b></td>
+<td align="center"><img src="docs/screenshots/install-code.svg" width="220"><br><b>Install code</b></td>
+</tr>
+</table>
+
+<sub>Drawings of the app's screens. The video boxes are left empty on purpose, and the camera and worker names and codes are examples.</sub>
+
+---
+
 ## Contents
+- [Screenshots](#screenshots)
 - [What it does](#what-it-does)
 - [How it works](#how-it-works)
 - [Workers (live-only users)](#workers-live-only-users)
