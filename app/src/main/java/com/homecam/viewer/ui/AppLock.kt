@@ -112,8 +112,16 @@ abstract class SecureActivity : AppCompatActivity() {
  */
 class ActivationActivity : AppCompatActivity() {
     private companion object {
-        const val SALT = "homecam-install-v1:"
-        const val HASH = "c191667772e1a38bb3092cef85d64cb2fa8558937633e94bb65b33347add9869"
+        // PBKDF2-HMAC-SHA256, 150 000 rounds: slow on purpose, so guessing the code from the app takes very long.
+        const val SALT = "homecam-install-v2"
+        const val ROUNDS = 150_000
+        const val HASH = "dba98c206068965e0115cb8e5a9b21c914f23b87b6d703d4a432d320b95f20bb"
+
+        fun hashOf(code: String): String {
+            val spec = javax.crypto.spec.PBEKeySpec(code.toCharArray(), SALT.toByteArray(), ROUNDS, 256)
+            return javax.crypto.SecretKeyFactory.getInstance("PBKDF2WithHmacSHA256").generateSecret(spec).encoded
+                .joinToString("") { "%02x".format(it) }
+        }
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -132,13 +140,29 @@ class ActivationActivity : AppCompatActivity() {
         box.addView(msg)
         val input = field("Code", "", android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD)
         box.addView(input, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(16) })
-        box.addView(ctrlButton("Continue") {
+        var checking = false
+        box.addView(ctrlButton("Continue") { btn ->
             val now = System.currentTimeMillis()
             if (now < Prefs.codeLockUntil) {
                 msg.text = "Too many wrong codes. Try again in ${(Prefs.codeLockUntil - now) / 1000 + 1} s."; return@ctrlButton
             }
-            val hash = java.security.MessageDigest.getInstance("SHA-256").digest((SALT + input.text.toString()).toByteArray())
-                .joinToString("") { "%02x".format(it) }
+            if (checking) return@ctrlButton
+            checking = true; btn.isEnabled = false; msg.text = "Checking…"
+            val typed = input.text.toString()
+            Thread {
+                val hash = runCatching { hashOf(typed) }.getOrDefault("")
+                runOnUiThread { checking = false; btn.isEnabled = true; onChecked(hash, input, msg) }
+            }.start()
+        }, LinearLayout.LayoutParams(dp(200), dp(56)).apply { gravity = Gravity.CENTER_HORIZONTAL; topMargin = dp(24) })
+        setContentView(box)
+        window.decorView.filterTouchesWhenObscured = true
+        onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
+            override fun handleOnBackPressed() { moveTaskToBack(true) }
+        })
+    }
+
+    private fun onChecked(hash: String, input: android.widget.EditText, msg: TextView) {
+            val now = System.currentTimeMillis()
             if (java.security.MessageDigest.isEqual(hash.toByteArray(), HASH.toByteArray())) {
                 Prefs.activated = true; Prefs.codeFails = 0
                 finish(); overridePendingTransition(0, 0)
@@ -149,12 +173,6 @@ class ActivationActivity : AppCompatActivity() {
                 input.setText("")
                 msg.text = if (fails >= 3) "Wrong code. Wait ${30L * (1L shl (fails - 3).coerceAtMost(6))} s before trying again." else "Wrong code."
             }
-        }, LinearLayout.LayoutParams(dp(200), dp(56)).apply { gravity = Gravity.CENTER_HORIZONTAL; topMargin = dp(24) })
-        setContentView(box)
-        window.decorView.filterTouchesWhenObscured = true
-        onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
-            override fun handleOnBackPressed() { moveTaskToBack(true) }
-        })
     }
 
     override fun onResume() {

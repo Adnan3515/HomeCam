@@ -142,8 +142,8 @@ object Prefs {
 
     // ---- Install code (asked once on every phone the app is installed on) ----
     var activated: Boolean
-        get() = sp.getBoolean("activated", false)
-        set(v) = sp.edit().putBoolean("activated", v).apply()
+        get() = sp.getBoolean("activated_v2", false)
+        set(v) = sp.edit().putBoolean("activated_v2", v).apply()
     var codeFails: Int
         get() = sp.getInt("code_fails", 0)
         set(v) = sp.edit().putInt("code_fails", v).apply()
