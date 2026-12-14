@@ -1,0 +1,17 @@
+<resources>
+    <style name="Theme.HomeCam" parent="Theme.Material3.Dark">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorSecondary">@color/local</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="colorSurface">@color/surface</item>
+    </style>
+    <style name="CtrlButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:layout_margin">3dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+</resources>

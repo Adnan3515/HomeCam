@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Everything must be encrypted (HTTPS) and use the phone's trusted certificates only:
+         user-installed certificates are NOT trusted, so a fake Wi-Fi / proxy can't read the traffic.
+         The recorder on the home network is reached by the Hikvision SDK's own connection, which
+         this setting doesn't affect. -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <!-- The EZVIZ SDK still makes a few plain requests to its own servers. -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">ezvizlife.com</domain>
+        <domain includeSubdomains="true">ezviz.com</domain>
+        <domain includeSubdomains="true">ezvizru.com</domain>
+        <domain includeSubdomains="true">ys7.com</domain>
+        <domain includeSubdomains="true">hik-connect.com</domain>
+        <domain includeSubdomains="true">hik-connectru.com</domain>
+    </domain-config>
+</network-security-config>
