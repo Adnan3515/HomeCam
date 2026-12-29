@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/make_tokens.py from design-tokens/. Do not edit by hand. -->
+<resources>
+    <style name="Type" parent="TextAppearance.AppCompat" />
+    <style name="Type.PageTitle" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">28sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Type.Heading2" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Type.Heading3" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Type.Title" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Type.Subtitle" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Type.BodyLg" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Type.BodyMd" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Type.BodySm" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Type.Label" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Type.Button" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Type.ButtonLg" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Type.Caption" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Type.Eyebrow" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="Type.Code" parent="TextAppearance.AppCompat">
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textColor">@color/ink</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+</resources>

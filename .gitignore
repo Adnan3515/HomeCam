@@ -10,4 +10,5 @@ local.properties
 *.keystore
 
 # The published app (also on the Releases page)
-!apk/HomeCam.apk
+!apk/AFCam.apk
+release/

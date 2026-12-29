@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/make_tokens.py from design-tokens/. Do not edit by hand. -->
+<resources>
+    <color name="canvas">#FFFFFF</color>
+    <color name="canvas_soft">#F6F5F4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_raised">#FFFFFF</color>
+    <color name="surface_sunken">#EFEEEC</color>
+    <color name="ink">#0D0D0D</color>
+    <color name="ink_secondary">#31302E</color>
+    <color name="ink_muted">#615D59</color>
+    <color name="ink_faint">#A39E98</color>
+    <color name="primary">#0075DE</color>
+    <color name="primary_hover">#0068C8</color>
+    <color name="primary_active">#005BAB</color>
+    <color name="primary_text">#0075DE</color>
+    <color name="primary_soft">#E7F1FB</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="hairline">#E6E6E6</color>
+    <color name="border_strong">#DDDDDD</color>
+    <color name="scrim">#660F0F0F</color>
+    <color name="success">#16803C</color>
+    <color name="success_soft">#EAF6EE</color>
+    <color name="warning">#A86400</color>
+    <color name="warning_soft">#FFF5E5</color>
+    <color name="danger">#C43232</color>
+    <color name="danger_soft">#FCEEEE</color>
+    <color name="danger_fill">#C43232</color>
+    <color name="info">#0075DE</color>
+    <color name="info_soft">#EAF3FC</color>
+    <color name="video_viewport">#111111</color>
+    <color name="video_letterbox">#080808</color>
+    <color name="video_overlay">#99000000</color>
+    <color name="video_on">#FFFFFF</color>
+    <color name="video_on_muted">#B3FFFFFF</color>
+    <color name="video_alert">#E39A3B</color>
+    <color name="video_grid_line">#66FFFFFF</color>
+    <color name="video_selection">#66C43232</color>
+    <color name="video_selection_line">#F07070</color>
+    <color name="timeline_continuous">#0075DE</color>
+    <color name="timeline_motion">#C43232</color>
+    <color name="timeline_alarm">#DD8A00</color>
+</resources>

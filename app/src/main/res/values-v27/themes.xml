@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.AFCam" parent="Base.AFCam">
+        <item name="android:navigationBarColor">@color/canvas_soft</item>
+        <item name="android:windowLightNavigationBar">@bool/light_bars</item>
+    </style>
+</resources>

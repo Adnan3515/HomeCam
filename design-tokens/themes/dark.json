@@ -1,0 +1,31 @@
+{
+  "color": {
+    "canvas": "#191919",
+    "canvas-soft": "#202020",
+    "surface": "#252525",
+    "surface-raised": "#2C2C2C",
+    "surface-sunken": "#161616",
+    "ink": "#EBEBEA",
+    "ink-secondary": "#C7C6C3",
+    "ink-muted": "#9B9A97",
+    "ink-faint": "#6F6E69",
+    "primary": "#0075DE",
+    "primary-hover": "#1A84E8",
+    "primary-active": "#005BAB",
+    "primary-text": "#4DA3F0",
+    "primary-soft": "#1B2F44",
+    "on-primary": "#FFFFFF",
+    "hairline": "#2F2F2F",
+    "border-strong": "#3A3A3A",
+    "scrim": "#99000000",
+    "success": "#4CC26B",
+    "success-soft": "#1E3325",
+    "warning": "#E39A3B",
+    "warning-soft": "#3A2C17",
+    "danger": "#F07070",
+    "danger-soft": "#3D2222",
+    "danger-fill": "#C43232",
+    "info": "#4DA3F0",
+    "info-soft": "#1B2F44"
+  }
+}

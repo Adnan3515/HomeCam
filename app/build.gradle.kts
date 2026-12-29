@@ -4,20 +4,25 @@ plugins {
 }
 
 android {
-    namespace = "com.homecam.viewer"
+    namespace = "com.afcam.viewer"
     compileSdk = 36
 
     defaultConfig {
+        // The app was called HomeCam. This ID must stay: with another one, phones see a different app and can't update.
         applicationId = "com.homecam.viewer"
         minSdk = 24
         targetSdk = 34
-        versionCode = 3
-        versionName = "1.2"
+        versionCode = 10
+        versionName = "1.6"
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk {
             // The EZVIZ / Hikvision native libraries ship for ARM only.
             abiFilters += listOf("arm64-v8a", "armeabi-v7a")
         }
     }
+
+    // Device tests run against the same build people install.
+    testBuildType = "release"
 
     buildTypes {
         release {
@@ -38,6 +43,8 @@ android {
         viewBinding = true
         buildConfig = true
     }
+
+    testOptions.unitTests.isIncludeAndroidResources = true
 
     packaging {
         // The SDK loads some .so files by path, so keep them extracted on install.
@@ -69,7 +76,17 @@ dependencies {
     implementation("androidx.biometric:biometric:1.1.0")
     // QR codes (Hik-Connect device QR on the Platform access page).
     implementation("com.google.zxing:core:3.5.3")
-    implementation("com.journeyapps:zxing-android-embedded:4.3.0") { isTransitive = false }
+    // Scanning: the camera and a decoder that works on the phone, without Google services.
+    implementation("androidx.camera:camera-camera2:1.4.2")
+    implementation("androidx.camera:camera-lifecycle:1.4.2")
+    implementation("androidx.camera:camera-view:1.4.2")
+    implementation("io.github.zxing-cpp:android:2.3.0")
     implementation("androidx.lifecycle:lifecycle-process:2.8.7")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
+
+    testImplementation("junit:junit:4.13.2")
+    // Draws the real screens on the PC (ScreenTest).
+    testImplementation("org.robolectric:robolectric:4.14.1")
+    androidTestImplementation("androidx.test:runner:1.6.2")
+    androidTestImplementation("androidx.test.ext:junit:1.2.1")
 }

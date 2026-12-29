@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Made by tools/make_tokens.py from design-tokens/. Do not edit by hand. -->
+<resources>
+    <dimen name="space_1">4dp</dimen>
+    <dimen name="space_2">8dp</dimen>
+    <dimen name="space_3">12dp</dimen>
+    <dimen name="space_4">16dp</dimen>
+    <dimen name="space_5">20dp</dimen>
+    <dimen name="space_6">24dp</dimen>
+    <dimen name="space_7">28dp</dimen>
+    <dimen name="space_8">32dp</dimen>
+    <dimen name="space_10">40dp</dimen>
+    <dimen name="space_12">48dp</dimen>
+    <dimen name="space_16">64dp</dimen>
+    <dimen name="radius_xs">4dp</dimen>
+    <dimen name="radius_sm">5dp</dimen>
+    <dimen name="radius_md">8dp</dimen>
+    <dimen name="radius_lg">12dp</dimen>
+    <dimen name="radius_xl">16dp</dimen>
+    <dimen name="size_touch">48dp</dimen>
+    <dimen name="size_icon">24dp</dimen>
+    <dimen name="size_icon_sm">20dp</dimen>
+    <dimen name="size_hairline">1dp</dimen>
+    <integer name="motion_fast">120</integer>
+    <integer name="motion_normal">180</integer>
+    <integer name="motion_slow">260</integer>
+    <integer name="motion_deliberate">320</integer>
+</resources>
