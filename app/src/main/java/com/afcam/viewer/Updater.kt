@@ -38,7 +38,7 @@ import java.security.cert.X509Certificate
  * Runs in the background of the open app, so watching cameras isn't interrupted.
  */
 object Updater {
-    const val REPO = "Adnan3515/HomeCam"
+    const val REPO = "Adnan3515/AF-Cam"
     const val CHANNEL = "updates"
     private const val TAG = "Updater"
     private const val DAY = 24 * 3_600_000L
