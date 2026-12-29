@@ -12,8 +12,8 @@ android {
         applicationId = "com.homecam.viewer"
         minSdk = 24
         targetSdk = 34
-        versionCode = 10
-        versionName = "1.6"
+        versionCode = 11
+        versionName = "1.7"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         ndk {
             // The EZVIZ / Hikvision native libraries ship for ARM only.
